@@ -5,7 +5,7 @@ Bài tập giữa kỳ môn Mạng máy tính (cá nhân). Chương trình mô p
 với kênh có thể làm mất **gói dữ liệu** và **ACK**, đo số lần truyền lại, thông lượng, hiệu suất và
 so sánh với công thức lý thuyết.
 
-- Sinh viên: `<Họ tên – MSSV>`
+- Sinh viên: `<BuiDuyVuong – 20223832>`
 - Ngôn ngữ: Python 3.9+
 
 ## Cấu trúc thư mục
