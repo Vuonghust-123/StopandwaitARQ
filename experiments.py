@@ -1,5 +1,4 @@
-"""Các thí nghiệm cho báo cáo. Chạy: python experiments.py
-Đồ thị lưu vào thư mục results/, bảng số liệu in ra màn hình và lưu results/summary.csv.
+"""
 
 Thí nghiệm:
   1. Mất cả gói và ACK với cùng xác suất p (0 -> 0,5)
@@ -7,6 +6,7 @@ Thí nghiệm:
   B. Chỉ mất ACK         (p_data = 0)
   2. Ảnh hưởng của timeout
   3. Ảnh hưởng của trễ lan truyền (RTT) lên hiệu suất
+  (đã có code vẽ đồ thị ở file riêng (make_report_figures.py), tuy vậy đoạn mã nguồn này được giữ nguyên hiện trạng (chỉ đổi thông số), giữ mã nguồn chạy ổn định chứ ko sửa thêm
 """
 import csv
 import os
